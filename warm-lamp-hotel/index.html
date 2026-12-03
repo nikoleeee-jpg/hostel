@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warm Lamp Hotel | Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">Warm Lamp</div>
+        <nav>
+            <a href="#/">Главная</a>
+            <a href="#/auth">Личный кабинет</a>
+            <a href="#/dashboard">Админ-панель</a>
+        </nav>
+    </header>
+
+    <main id="app">
+        <div id="home-view" class="view">
+            <section class="hero">
+                <p>Добро пожаловать в сеть отелей</p>
+                <h1>WARM LAMP HOTEL</h1>
+                <a href="#booking" class="hero-btn">Забронировать сейчас</a>
+            </section>
+
+            <h2 class="section-title">Почему стоит остановиться у нас?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>COMFORT</h3>
+                    <p>Мы обещаем вам полный уют и комфорт в номерах. Условия питания есть раздельные для молодежи, и самое главное - мы подстраиваемся под клиента!</p>
+                </div>
+                <div class="feature-card">
+                    <h3>LOYALTY PROGRAM</h3>
+                    <p>Любой желающий может скачать нашу виртуальную карту лояльности и получить скидку на проживание от 5% на любой номер.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>FEDERAL NETWORK</h3>
+                    <p>Компания "WARM LAMP" - это федеральная сеть, в которой действуют единые стандарты и правила вне зависимости от города.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>GEOGRAPHY</h3>
+                    <p>32 хостела нашей сети расположились от Москвы до Мурманска. Куда бы вы не поехали, хостелы Warm Lamp всегда рядом!</p>
+                </div>
+            </div>
+
+            <h2 class="section-title">Наши Номера</h2>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-img room-img--president"></div>
+                    <div class="room-info">
+                        <h3>Президентский Люкс</h3>
+                        <p>Просторный номер с панорамным видом, ванной с джакузи и личным дворецким. Идеально для особых случаев.</p>
+                        <span class="room-price">12 000 ₽ / ночь</span>
+                        <a href="#booking" class="room-select">Выбрать</a>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-img room-img--deluxe"></div>
+                    <div class="room-info">
+                        <h3>Стандарт Делюкс</h3>
+                        <p>Уютный номер с двуспальной кроватью, рабочим местом и всеми удобствами для комфортного отдыха.</p>
+                        <span class="room-price">5 500 ₽ / ночь</span>
+                        <a href="#booking" class="room-select">Выбрать</a>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-img room-img--hostel"></div>
+                    <div class="room-info">
+                        <h3>Молодежный Хостел</h3>
+                        <p>Стильные кровати-капсулы, общая лаунж-зона и отличная атмосфера для путешественников со всего мира.</p>
+                        <span class="room-price">1 200 ₽ / ночь</span>
+                        <a href="#booking" class="room-select">Выбрать</a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title">Отзывы гостей</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p>"Невероятная атмосфера! Чувствовал себя как дома. Персонал очень вежливый, а завтраки просто божественные."</p>
+                    <div class="review-author">- Александр М.</div>
+                </div>
+                <div class="review-card">
+                    <p>"Бронировала номер для мамы. Всё чисто, уютно, тепло. Отдельное спасибо за карту лояльности - сэкономила прилично!"</p>
+                    <div class="review-author">- Екатерина В.</div>
+                </div>
+                <div class="review-card">
+                    <p>"Лучший хостел в Мурманске! Тихо, спокойно, есть место для работы. Обязательно вернусь еще раз."</p>
+                    <div class="review-author">- Дмитрий С.</div>
+                </div>
+            </div>
+
+            <section class="booking-container" id="booking">
+                <h2 class="section-title booking-title">Забронировать номер</h2>
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-group">
+                        <label for="city">Куда едете?</label>
+                        <select id="city" required>
+                            <option value="Москва">Москва</option>
+                            <option value="Мурманск">Мурманск</option>
+                            <option value="Санкт-Петербург">Санкт-Петербург</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Кол-во гостей</label>
+                        <input type="number" id="guests" min="1" max="10" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkin">Заезд</label>
+                        <input type="date" id="checkin" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout">Выезд</label>
+                        <input type="date" id="checkout" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="clientName">Ваше имя</label>
+                        <input type="text" id="clientName" placeholder="Иван Иванов" required>
+                    </div>
+                    <button type="submit" class="full-width">Забронировать</button>
+                </form>
+            </section>
+        </div>
+
+        <div id="dynamic-view" class="view" hidden></div>
+    </main>
+
+    <footer>
+        <div class="logo">Warm Lamp</div>
+        <p>© 2026 Warm Lamp Hotel. Все права защищены.</p>
+        <p class="footer-note">Сделано с душой и заботой о каждом госте.</p>
+    </footer>
+
+    <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <h2 class="modal-title" id="modalTitle">Успешно!</h2>
+            <p>Ваша заявка принята. Мы свяжемся с вами в ближайшее время.</p>
+            <button type="button" class="modal-actions" id="closeModal">Отлично</button>
+        </div>
+    </div>
+</body>
+</html>
